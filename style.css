@@ -1,0 +1,30 @@
+:root { --background: #fbfaf7; --surface: #ffffff; --text: #111418; --text-muted: #4a525c; --border: #d4d7dc; --field-border: #7a818a; --accent: #0f5e63; --on-accent: #ffffff; --warn-background: #fff4d6; --warn-text: #5c3d00; --danger: #b3261e; --on-danger: #ffffff; --danger-background: #fdecea; --danger-text: #7a1a14; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --background: #0f1214; --surface: #171b1f; --text: #eef0f2; --text-muted: #b3bac2; --border: #333a42; --field-border: #6f7985; --accent: #5fc7cc; --on-accent: #0b1416; --warn-background: #3a2c05; --warn-text: #ffe3a3; --danger: #ffb4ab; --on-danger: #410e0b; --danger-background: #3b1412; --danger-text: #ffdad6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.skip { position: absolute; left: -999px; top: 0; padding: .75rem 1rem; background: var(--accent); color: var(--on-accent); }
+.skip:focus { left: 0; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 1rem; }
+header { padding-top: 1.25rem; padding-bottom: .5rem; }
+.brand { display: inline-flex; align-items: center; gap: .5rem; color: var(--text); text-decoration: none; font-weight: 900; letter-spacing: .08em; font-size: 1.25rem; min-height: 48px; }
+.mark { width: 28px; height: 28px; color: var(--accent); }
+h1 { font-size: 2rem; line-height: 1.2; margin: 1rem 0 .5rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 .5rem; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.tagline { font-size: 1.2rem; color: var(--text-muted); margin-top: 0; }
+.draft { background: var(--warn-background); color: var(--warn-text); border-radius: 8px; padding: .75rem 1rem; font-weight: 600; }
+.summary { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: .75rem 1rem; }
+.summary strong { display: block; }
+.placeholder { font-style: italic; color: var(--text-muted); }
+.muted { color: var(--text-muted); }
+ul { padding-left: 1.25rem; }
+li { margin: .25rem 0; }
+.links { list-style: none; padding: 0; }
+.links li { margin: 0; }
+.links a { display: inline-flex; align-items: center; min-height: 48px; }
+.code { font: 700 2rem/1.2 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .1em; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .5rem 1.25rem; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }
+footer { margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem; border-top: 1px solid var(--border); font-size: .95rem; }
+footer ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+footer a { display: inline-flex; align-items: center; min-height: 48px; }
