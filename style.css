@@ -100,6 +100,9 @@ main { flex: 1 0 auto; }
 .shot-rows h3 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 12px; }
 .shot-rows p { margin: 0; color: var(--text-muted); font-size: 1.125rem; line-height: 1.6; }
 /* "What makes Up-End different": an icon, a title and a line each. */
+/* The owner's main point, in bold under the heading. */
+.diff-lead { margin: -8px 0 40px; max-width: 40rem; font-weight: 700; font-size: 1.125rem; line-height: 1.45; color: var(--text); }
+@media (min-width: 900px) { .diff-lead { font-size: 1.25rem; margin-bottom: 48px; } }
 .diff { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px; }
 .diff svg { width: 36px; height: 36px; color: var(--accent); margin-bottom: 16px; }
 .diff h3 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 8px; }
