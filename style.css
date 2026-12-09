@@ -52,6 +52,8 @@ main { flex: 1 0 auto; }
 .phone img { width: 100%; height: auto; border-radius: 22px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .75rem 1.25rem; border-radius: 10px; background: var(--brand); color: var(--on-brand); font-weight: 700; text-decoration: none; }
 .button.block { display: flex; width: 100%; }
+/* Poppy Red is 4.1:1 with white, so red buttons with words on use large text (bold 20px). */
+.button.big { font-size: 1.25rem; padding: .875rem 1.5rem; }
 
 /* Home */
 .hero { padding: 40px 0 48px; }
@@ -152,6 +154,23 @@ main { flex: 1 0 auto; }
 .join-card .help { margin-top: 16px; color: var(--text-muted); }
 @media (min-width: 900px) { .join-card { padding: 32px; } .join-card .code { font-size: 3.5rem; } }
 .later .lead { margin-bottom: 32px; }
+/* "Want to be part of Up-End?" (home page) and the form at /interest/ */
+.interest-box { display: grid; gap: 12px; justify-items: start; padding: 24px; border: 1px solid var(--field-border); border-radius: 16px; background: var(--surface); }
+.interest-box h2 { font-size: clamp(1.625rem, 3vw, 2rem); line-height: 1.2; }
+.interest-box p { margin: 0 0 8px; color: var(--text-muted); font-size: 1.125rem; line-height: 1.5; }
+.interest-form { display: grid; gap: 28px; margin-top: 28px; }
+.interest-form fieldset { margin: 0; padding: 0; border: 0; }
+.field-label, .interest-form legend { display: block; margin-bottom: 10px; padding: 0; font-weight: 700; font-size: 1.125rem; }
+.interest-form input[type="email"] { width: 100%; min-height: 52px; padding: 12px 14px; border: 1px solid var(--field-border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-size: 1.125rem; }
+.choice { display: flex; align-items: center; gap: 14px; min-height: 48px; font-size: 1.0625rem; cursor: pointer; }
+.choice input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--accent); }
+.interest-form input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.interest-form .muted { margin: 0; }
+.interest-form button { justify-self: start; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.interest-form button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+/* Only bots fill this in. Hidden from people and screen readers. */
+.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+@media (min-width: 900px) { .interest-box { padding: 32px; } }
 .later .swipe-hint { margin: 0 0 16px; }
 .later .closing { margin-top: 40px; color: var(--text-muted); }
 @media (min-width: 900px) { .later .shots { justify-content: flex-start; } .later .shots li { text-align: left; } }
